@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>Hood Rich Gaming — The Streets Play Here</title>
+  <meta name="description" content="Hood Rich Gaming — an urban-style social casino demo with free virtual credits. No cash value.">
+  <style>
+    :root{--bg:#090909;--panel:#151515;--panel2:#1d1b1a;--gold:#e7b84b;--red:#e33b32;--muted:#aaa39a;--line:#332b20}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#39200e 0,#120d0b 38%,var(--bg) 72%);color:#f8f4ed;font-family:Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+    button{font:inherit;cursor:pointer}.wrap{max-width:1180px;margin:auto;padding:0 20px}
+    header{position:sticky;top:0;z-index:5;background:#090909eF;border-bottom:1px solid #352719;backdrop-filter:blur(14px)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:1000;letter-spacing:1.4px;font-size:20px}.brand b{color:var(--gold)}.brand small{display:block;color:#9b9185;font-size:9px;letter-spacing:3px;margin-top:2px}
+    .navlinks{display:flex;gap:22px;color:#d8d0c5;font-size:13px}.navlinks a{color:inherit;text-decoration:none}.navlinks a:hover{color:var(--gold)}
+    .balance{border:1px solid #6b5127;background:#20190e;padding:10px 14px;border-radius:9px;color:var(--gold);font-weight:800;font-size:13px;white-space:nowrap}
+    .hero{padding:62px 0 38px;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center}
+    .eyebrow{color:var(--gold);font-size:11px;font-weight:900;letter-spacing:3px;text-transform:uppercase}
+    h1{font-size:clamp(42px,7vw,76px);line-height:.94;letter-spacing:-3px;margin:14px 0 18px;text-transform:uppercase}
+    h1 span{color:var(--gold);text-shadow:0 0 28px #c58c3155}.hero p{color:#c4bbb0;line-height:1.65;max-width:540px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.btn{border:0;border-radius:8px;padding:13px 18px;font-weight:900}.primary{background:linear-gradient(135deg,#f2ce75,#bd8425);color:#17100a;box-shadow:0 8px 25px #c18b3033}.secondary{background:#211c18;color:#f6e8cb;border:1px solid #57432a}
+    .hero-art{min-height:300px;border:1px solid #5b4324;border-radius:18px;background:linear-gradient(145deg,#21150d,#100e0d 55%,#29100e);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 20px 70px #0009}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #e7b84b44;border-radius:50%;box-shadow:0 0 0 24px #e7b84b0b,0 0 0 48px #e7b84b08}
+    .hero-art:after{width:170px;height:170px}.crest{text-align:center;z-index:1;text-shadow:0 4px 22px #000;font-weight:1000;letter-spacing:2px}.crest .crown{font-size:52px;color:var(--gold)}.crest strong{display:block;font-size:35px;line-height:1}.crest em{font-style:normal;color:var(--red);font-size:11px;letter-spacing:5px}
+    .ticker{border-top:1px solid #30261a;border-bottom:1px solid #30261a;background:#100d0b;padding:13px 0;color:#c6a35e;font-size:11px;letter-spacing:2px;text-align:center;font-weight:800}
+    section{padding:36px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:18px}.section-head h2{margin:0;font-size:25px;text-transform:uppercase;letter-spacing:.5px}.section-head p{margin:6px 0 0;color:var(--muted);font-size:13px}
+    .games{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.game{background:linear-gradient(145deg,#211d19,#111);border:1px solid var(--line);border-radius:13px;overflow:hidden}.game-art{height:145px;display:grid;place-items:center;font-size:47px;font-weight:1000;letter-spacing:2px;position:relative;text-shadow:0 5px 20px #000}.game-art:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#090909aa,transparent 75%)}.game-art span{z-index:1}.buffalo{background:radial-gradient(circle at 50% 30%,#b47b28,#40240f 50%,#110d0b)}.royal{background:radial-gradient(circle at 50% 30%,#8e2026,#320b12 55%,#100a0a)}.diamond{background:radial-gradient(circle at 50% 30%,#317f9c,#123344 55%,#080e13)}.seven{background:radial-gradient(circle at 50% 30%,#d19b35,#5c2c0c 55%,#120b07)}.fruit{background:radial-gradient(circle at 50% 30%,#9c3424,#40100d 55%,#100909)}.wild{background:radial-gradient(circle at 50% 30%,#5b8b37,#1b3218 55%,#080e08)}
+    .game-body{padding:15px}.game-body h3{margin:0 0 6px;font-size:16px}.game-body p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}.game-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px}.tag{color:#d6b56d;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.play{background:#e7b84b;color:#170f06;border:0;border-radius:6px;padding:9px 13px;font-weight:900;font-size:12px}
+    .notice{border:1px solid #59451f;background:#1a150d;border-radius:12px;padding:17px;color:#d6c7ac;font-size:12px;line-height:1.6}.notice strong{color:var(--gold)}
+    footer{border-top:1px solid #332719;padding:25px 0 38px;color:#8d857b;font-size:11px;line-height:1.7}
+    .modal{position:fixed;inset:0;background:#000c;display:none;place-items:center;z-index:10;padding:18px}.modal.open{display:grid}.modal-box{width:min(440px,100%);background:#171411;border:1px solid #725323;border-radius:15px;padding:22px;box-shadow:0 20px 80px #000}.modal-top{display:flex;justify-content:space-between;align-items:center}.modal-top h3{margin:0;color:var(--gold)}.close{background:transparent;border:0;color:#fff;font-size:24px}.reels{display:flex;justify-content:center;gap:8px;margin:24px 0}.reel{width:82px;height:82px;background:linear-gradient(#f6e6bd,#b58a3f);border:4px solid #5d4119;border-radius:9px;display:grid;place-items:center;color:#241608;font-size:34px;font-weight:1000}.game-controls{display:flex;gap:9px}.game-controls button{flex:1}.small{font-size:11px;color:#a9a096;line-height:1.5}.result{min-height:22px;text-align:center;color:var(--gold);font-weight:800;font-size:13px}
+    @media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:42px}.hero-art{min-height:235px}.games{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}}
+    @media(max-width:460px){.games{grid-template-columns:1fr}.balance{font-size:11px;padding:9px}.brand{font-size:17px}h1{letter-spacing:-2px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand">HOOD RICH <b>GAMING</b><small>THE STREETS PLAY HERE</small></div>
+  <nav class="navlinks"><a href="#lobby">Game Lobby</a><a href="#about">About</a><a href="#responsible">Play Info</a></nav>
+  <div class="balance">FREE CREDITS: <span id="credits">1,000</span></div>
+</div></header>
+<main>
+  <div class="wrap hero">
+    <div><div class="eyebrow">Welcome to the neighborhood</div><h1>Big wins.<br><span>Street style.</span></h1>
+      <p>Step into Hood Rich Gaming: a bold, mobile-ready social casino concept featuring original game experiences and free-play virtual credits.</p>
+      <div class="actions"><button class="btn primary" onclick="document.querySelector('#lobby').scrollIntoView({behavior:'smooth'})">ENTER THE LOBBY</button><button class="btn secondary" onclick="bonus()">CLAIM DAILY DEMO BONUS</button></div>
+    </div>
+    <div class="hero-art"><div class="crest"><div class="crown">♛</div><strong>HOOD RICH</strong><em>GAMING CLUB</em></div></div>
+  </div>
+</main>
+<div class="ticker">★ FREE-PLAY DEMO &nbsp; • &nbsp; VIRTUAL CREDITS ONLY &nbsp; • &nbsp; NO CASH VALUE &nbsp; • &nbsp; 18+ CONCEPT</div>
+<section id="lobby"><div class="wrap">
+  <div class="section-head"><div><h2>Featured games</h2><p>Choose a game to preview the first playable demo.</p></div><span class="tag">Season 01 · The Gold Standard</span></div>
+  <div class="games">
+    <article class="game"><div class="game-art buffalo"><span>BUFFALO</span></div><div class="game-body"><h3>Buffalo Stampede</h3><p>A western-inspired reel demo with bold gold-and-amber styling.</p><div class="game-foot"><span class="tag">5-reel concept</span><button class="play" onclick="openGame('Buffalo Stampede')">PLAY DEMO</button></div></div></article>
+    <article class="game"><div class="game-art royal"><span>ROYAL</span></div><div class="game-body"><h3>Royal Fortunes</h3><p>Regal symbols, rich reds and a classic high-roller atmosphere.</p><div class="game-foot"><span class="tag">Coming features</span><button class="play" onclick="openGame('Royal Fortunes')">PLAY DEMO</button></div></div></article>
+    <article class="game"><div class="game-art diamond"><span>DIAMOND</span></div><div class="game-body"><h3>Diamond Rush</h3><p>A cool-toned gem-themed game concept with sparkling visuals.</p><div class="game-foot"><span class="tag">Coming features</span><button class="play" onclick="openGame('Diamond Rush')">PLAY DEMO</button></div></div></article>
+    <article class="game"><div class="game-art seven"><span>777</span></div><div class="game-body"><h3>Golden Seven</h3><p>Classic lucky-seven styling with a polished gold finish.</p><div class="game-foot"><span class="tag">Coming features</span><button class="play" onclick="openGame('Golden Seven')">PLAY DEMO</button></div></div></article>
+    <article class="game"><div class="game-art fruit"><span>FRUIT</span></div><div class="game-body"><h3>Fruit Frenzy</h3><p>A bright, retro-inspired fruit-machine direction.</p><div class="game-foot"><span class="tag">Coming features</span><button class="play" onclick="openGame('Fruit Frenzy')">PLAY DEMO</button></div></div></article>
+    <article class="game"><div class="game-art wild"><span>WILD</span></div><div class="game-body"><h3>Wild Kenny</h3><p>An untamed adventure theme for a future original slot.</p><div class="game-foot"><span class="tag">Coming features</span><button class="play" onclick="openGame('Wild Kenny')">PLAY DEMO</button></div></div></article>
+  </div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div><h2>Built for the players</h2><p>A first look at the Hood Rich Gaming experience.</p></div></div>
+  <div class="notice">This is the <strong>foundation preview</strong>. It demonstrates the visual identity, responsive lobby, game-launch modal and a local demo-credit counter. Player accounts, secure server-side balances, database storage and production game logic are not connected yet.</div>
+</div></section>
+<section id="responsible"><div class="wrap"><div class="notice"><strong>Free-play only:</strong> Credits in this preview are fictional, have no cash value, cannot be purchased, transferred, redeemed or withdrawn, and are stored only in this browser for demonstration. No real-money wagering or payments are enabled. Any future real-money feature requires separate legal review, licensing, age/identity controls, geolocation controls, responsible-gaming protections and approved payment arrangements before launch.</div></div></section>
+<footer><div class="wrap">© 2026 Hood Rich Gaming. Concept preview. All game names and artwork are placeholders for original development. This demo is not a licensed gambling service.</div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="gameTitle"><div class="modal-box">
+  <div class="modal-top"><h3 id="gameTitle">Game Demo</h3><button class="close" onclick="closeGame()" aria-label="Close">×</button></div>
+  <p class="small">Free-play preview · 10 virtual credits per spin · no cash value.</p>
+  <div class="reels"><div class="reel" id="r1">7</div><div class="reel" id="r2">♦</div><div class="reel" id="r3">♛</div></div>
+  <div class="result" id="result" aria-live="polite">Ready when you are.</div>
+  <div class="game-controls"><button class="btn secondary" onclick="closeGame()">BACK TO LOBBY</button><button class="btn primary" onclick="spin()">SPIN · 10</button></div>
+</div></div>
+<script>
+  let credits = Number(localStorage.getItem('hrg_demo_credits') || 1000);
+  let activeGame = 'Game Demo';
+  const symbols = ['7','♦','♛','★','●','◆'];
+  function renderCredits(){document.getElementById('credits').textContent=credits.toLocaleString();localStorage.setItem('hrg_demo_credits',String(credits));}
+  function bonus(){credits+=100;renderCredits();alert('100 free demo credits added. These credits have no cash value.');}
+  function openGame(name){activeGame=name;document.getElementById('gameTitle').textContent=name;document.getElementById('result').textContent='Ready when you are.';document.getElementById('modal').classList.add('open');}
+  function closeGame(){document.getElementById('modal').classList.remove('open');}
+  function spin(){if(credits<10){document.getElementById('result').textContent='Not enough demo credits. Claim the free demo bonus.';return;}credits-=10;const vals=[0,1,2].map(()=>symbols[Math.floor(Math.random()*symbols.length)]);['r1','r2','r3'].forEach((id,i)=>document.getElementById(id).textContent=vals[i]);let win=0;if(vals.every(x=>x===vals[0]))win=50;else if(new Set(vals).size===2)win=15;credits+=win;renderCredits();document.getElementById('result').textContent=win?`Demo match! +${win} virtual credits.`:'No match this spin. Try the free-play demo again.';}
+  renderCredits();
+  document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeGame();});
+</script>
+</body></html>
